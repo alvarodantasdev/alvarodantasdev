@@ -14,7 +14,7 @@
 
 - 💼 Trabalho com **TI** e gosto de transformar rotinas manuais em sistemas simples e úteis
 - 🌱 Estudando e criando projetos web, do front-end ao banco de dados
-- 🎓 Cursando faculdade na área de tecnologia <!-- AJUSTE: informe o curso se quiser -->
+- 🎓 Cursando Engenharia de Software - UFMT <!-- AJUSTE: informe o curso se quiser -->
 - 📍 Mato Grosso, Brasil 🇧🇷
 
 ## 🛠️ Tecnologias
@@ -37,10 +37,10 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/SEU-LINKEDIN-AQUI/">
+<a href="[https://www.linkedin.com/in/alvaro-dantas-a65581271/)">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:SEU-EMAIL-AQUI">
+<a href="mailto:alvarodantasdev@gmail.com">
   <img src="https://img.shields.io/badge/E--mail-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
 </a>
 
