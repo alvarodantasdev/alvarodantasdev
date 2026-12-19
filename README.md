@@ -13,7 +13,7 @@
 ## 👨‍💻 Sobre mim
 
 - 💼 Trabalho com **TI** e gosto de transformar rotinas manuais em sistemas simples e úteis
-- 🌱 Estudando e criando projetos web, do front-end ao banco de dados
+- 👨‍💻 Estudando e criando projetos web, do front-end ao banco de dados
 - 🎓 Cursando Engenharia de Software - UFMT <!-- AJUSTE: informe o curso se quiser -->
 - 📍 Mato Grosso, Brasil 🇧🇷
 
